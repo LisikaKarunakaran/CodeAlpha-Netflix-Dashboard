@@ -1,35 +1,35 @@
-# 🎬 CodeAlpha Netflix Dashboard
+# CodeAlpha Netflix Dashboard
 
-> **An interactive Netflix Movies & TV Shows Analytics Dashboard built using Python, Streamlit, Pandas, and Plotly as part of the CodeAlpha Data Analytics Internship.**
-
----
-
-# 📌 Project Overview
-
-The **CodeAlpha Netflix Dashboard** is an interactive web application developed using **Python** and **Streamlit** to analyze the Netflix Movies & TV Shows dataset.
-
-The dashboard enables users to explore Netflix content through interactive visualizations, KPI cards, filters, and geographical analysis. It provides meaningful insights into Netflix's content library, helping users understand trends in movies, TV shows, genres, ratings, release years, and country-wise content distribution.
+An interactive Netflix Movies & TV Shows Analytics Dashboard built using **Python**, **Streamlit**, **Pandas**, and **Plotly** as part of the **CodeAlpha Data Analytics Internship**.
 
 ---
 
-# ✨ Features
+# Project Overview
 
-* 📊 Interactive Dashboard
-* 🎯 KPI Cards
-* 🎬 Movies vs TV Shows Analysis
-* 🌍 Top Countries Analysis
-* 🗺️ World Map Visualization
-* 📅 Release Year Trend
-* ⭐ Rating Distribution
-* 🎭 Genre Analysis
-* 🔍 Interactive Sidebar Filters
-* 📋 Dataset Explorer
-* 📥 Download Filtered Dataset as CSV
-* 👩‍💻 About Developer Section
+The **CodeAlpha Netflix Dashboard** is an interactive data visualization application developed using **Python** and **Streamlit**. It provides comprehensive insights into the Netflix Movies & TV Shows dataset through interactive charts, KPI cards, filters, and geographical visualizations.
+
+The dashboard enables users to explore content distribution, release trends, ratings, genres, and country-wise availability while providing an intuitive interface for data exploration.
 
 ---
 
-# 🛠️ Technologies Used
+# Features
+
+* Interactive dashboard built with Streamlit
+* KPI cards for quick insights
+* Movies vs TV Shows analysis
+* Top countries analysis
+* World map visualization
+* Release year trend analysis
+* Content rating distribution
+* Genre analysis
+* Interactive sidebar filters
+* Dataset explorer
+* Download filtered dataset as CSV
+* About developer section
+
+---
+
+# Technologies Used
 
 * Python
 * Streamlit
@@ -41,69 +41,58 @@ The dashboard enables users to explore Netflix content through interactive visua
 
 ---
 
-# 📂 Dataset Information
+# Dataset Information
 
 **Dataset:** Netflix Movies & TV Shows Dataset
 
-The dataset contains information including:
+The dataset contains the following information:
 
-* Movie & TV Show Titles
-* Directors
+* Title
+* Type (Movie / TV Show)
+* Director
 * Cast
 * Country
 * Release Year
 * Rating
 * Duration
-* Genres
+* Genre
 * Description
 
 ---
 
-# 📸 Dashboard Screenshots
+# Dashboard Screenshots
 
-## 🏠 Home Dashboard
+## Home Dashboard
 
 ![Dashboard](images/dashboard.png)
 
----
-
-## 📊 KPI Cards
+## KPI Cards
 
 ![KPI Cards](images/kpi_cards.png)
 
----
-
-## 🎬 Movies vs TV Shows
+## Movies vs TV Shows
 
 ![Movies vs TV Shows](images/movies_vs_tvshows.png)
 
----
-
-## 🌍 Top Countries Analysis
+## Top Countries Analysis
 
 ![Top Countries](images/top_countries.png)
 
----
-
-## 🗺️ World Map
+## World Map
 
 ![World Map](images/world_map.png)
 
----
-
-## 📋 Dataset Explorer
+## Dataset Explorer
 
 ![Dataset Explorer](images/dataset_explorer.png)
 
----
-
-## 👩‍💻 About Section
+## About Section
 
 ![About Section](images/about.png)
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 ```text
 CodeAlpha_Netflix_DataVisualization/
@@ -128,27 +117,27 @@ CodeAlpha_Netflix_DataVisualization/
 
 ---
 
-# ⚙️ Installation
+# Installation
 
-## 1️⃣ Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/LisikaKarunakaran/CodeAlpha-Netflix-Dashboard.git
 ```
 
-## 2️⃣ Navigate to the Project Folder
+## Navigate to the Project Directory
 
 ```bash
 cd CodeAlpha-Netflix-Dashboard
 ```
 
-## 3️⃣ Install Dependencies
+## Install Required Packages
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 4️⃣ Run the Application
+## Run the Application
 
 ```bash
 streamlit run app.py
@@ -156,57 +145,59 @@ streamlit run app.py
 
 ---
 
-# 🚀 Future Enhancements
+# Future Enhancements
 
-* AI-Based Movie Recommendation System
-* Sentiment Analysis on User Reviews
-* Live Netflix Dataset Updates
-* Advanced Interactive Analytics
-* User Authentication
-* Dark Mode Theme
-* Dashboard Report Export
+* AI-based movie recommendation system
+* Sentiment analysis on user reviews
+* Live Netflix dataset updates
+* Advanced analytics dashboard
+* User authentication
+* Dark mode interface
+* Export dashboard reports
 
 ---
 
-# 👩‍💻 Developer
+# Developer
 
-## **Lisika Karunakaran**
+## Lisika Karunakaran
 
 **B.Tech – Artificial Intelligence & Data Science**
 
-I am passionate about **Artificial Intelligence, Data Analytics, Machine Learning, Deep Learning, Generative AI, and Data Visualization**. I enjoy building interactive dashboards and intelligent applications that transform data into meaningful insights and solve real-world problems.
+I am passionate about Artificial Intelligence, Data Analytics, Machine Learning, Deep Learning, Generative AI, and Data Visualization. I enjoy building intelligent applications and interactive dashboards that transform data into meaningful insights and support data-driven decision-making.
 
-### 🌐 Connect with Me
+### Contact
 
-* **GitHub:** https://github.com/LisikaKarunakaran
-* **LinkedIn:** https://www.linkedin.com/in/lisika-k-3828902a4
+**Email:** [lisikalisika6@gmail.com](mailto:lisikalisika6@gmail.com)
+
+**GitHub:** https://github.com/LisikaKarunakaran
+
+**LinkedIn:** https://www.linkedin.com/in/lisika-k-3828902a4
 
 ---
 
-# 🙏 Acknowledgements
+# Acknowledgements
+
+This project was completed as part of the **CodeAlpha Data Analytics Internship**.
 
 Special thanks to:
 
-* **CodeAlpha** for providing the opportunity to complete this project as part of the **Data Analytics Internship**.
-* **Streamlit** for making interactive dashboard development simple and efficient.
-* **Plotly** for creating rich, interactive data visualizations.
-* **Pandas** and **NumPy** for powerful data processing and analysis.
-* The contributors of the **Netflix Movies & TV Shows Dataset**.
+* CodeAlpha
+* Streamlit
+* Plotly
+* Pandas
+* NumPy
+* Contributors of the Netflix Movies & TV Shows Dataset
 
 ---
 
-# ⭐ Support
+# License
 
-If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
-
-Thank you for visiting this repository and exploring my project!
+This project is intended for educational and portfolio purposes.
 
 ---
 
-## 📬 Contact
+# Support
 
-📧 **Email:** [lisikalisika6@gmail.com](mailto:lisikalisika6@gmail.com)
+If you found this project useful, please consider giving it a star on GitHub.
 
-🔗 **GitHub:** https://github.com/LisikaKarunakaran
-
-💼 **LinkedIn:** https://www.linkedin.com/in/lisika-k-3828902a4
+Thank you for visiting this repository.
